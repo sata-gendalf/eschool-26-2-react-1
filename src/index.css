@@ -1,0 +1,108 @@
+body {
+    font: 16px/1.5 Arial, sans-serif;
+    background: #f6f4ee;
+    color: #203831;
+}
+
+main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 12px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+    gap: 12px;
+    margin-top: 20px;
+}
+
+article {
+    padding: 16px;
+    border-radius: 12px;
+}
+
+.sand { background: #efe3cd; }
+.rose { background: #f9dfe6; }
+.blue { background: #dcebf9; }
+.red { background: #ffdfcc; }
+.cream { background: #fff0ba; }
+.mint { background: #d4efdf; }
+
+section {
+    background: white;
+    padding: clamp(16px, 3vw, 32px);
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+h1, h2, h3 {
+    margin: 0 0 12px;
+    line-height: 1.2;
+}
+
+h1 {
+    margin: 0 0 28px;
+    font-size: clamp(28px, 5vw, 48px);
+    letter-spacing: -0.04em;
+}
+
+.books {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 265px), 1fr));
+    gap: 14px;
+    margin-bottom: 22px;
+}
+
+.books article {
+    display: flex;
+    flex-direction: column;
+    background: #f4f6f3;
+    border-top: 5px solid #347563;
+}
+
+.books article:nth-child(2) { border-color: #db8752; }
+.books article:nth-child(3) { border-color: #7084bf; }
+
+.quantity {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: auto;
+    padding-top: 12px;
+}
+
+label {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin: 8px 0;
+}
+
+input, select, button {
+    font: inherit;
+    max-width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #bfcec6;
+    border-radius: 9px;
+    padding: 8px 12px;
+    color: inherit;
+    background: white;
+    accent-color: #216452;
+}
+
+button {
+    background: #216452;
+    color: white;
+    border-color: transparent;
+    cursor: pointer;
+    margin: 4px 6px 4px 0;
+}
+
+button:hover { background: #154437; }
+button:disabled { opacity: 0.45; cursor: default; }
+section > input { margin-right: 8px; }
+pre { overflow: auto; }
+.time { font: bold 44px monospace; margin-bottom: 14px; }
+blockquote { border-left: 4px solid #347563; margin: 16px 0; padding-left: 16px; }
