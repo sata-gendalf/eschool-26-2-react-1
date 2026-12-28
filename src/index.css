@@ -9,3 +9,22 @@ main {
     margin: 40px auto;
     padding: 0 12px;
 }
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+    gap: 12px;
+    margin-top: 20px;
+}
+
+article {
+    padding: 16px;
+    border-radius: 12px;
+}
+
+.sand { background: #efe3cd; }
+.rose { background: #f9dfe6; }
+.blue { background: #dcebf9; }
+.red { background: #ffdfcc; }
+.cream { background: #fff0ba; }
+.mint { background: #d4efdf; }
